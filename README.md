@@ -4,10 +4,10 @@
 - [Tableau](https://public.tableau.com/app/profile/brianwei/viz/AirlineReviews_17155497533640/Dashboard)
 
 ## **Introduction**
-Air travel is an essential part of modern life, connecting people and places across vast distances. In such a competitive industry, airlines constantly strive to improve their services and provide passengers with a seamless travel experience. This project aims to analyze customer airline reviews found [online](https://www.airlinequality.com/) to gain a better understanding of the quality of service offered by different airlines worldwide, identifying key factors that influence passenger satisfaction.
+Air travel is an essential part of modern life, connecting people and places across vast distances. In such a competitive industry, airlines constantly strive to improve their services and provide passengers with the best travel experience possible. This project aims to analyze customer airline reviews found [online](https://www.airlinequality.com/) to gain a better understanding of the quality of service offered by different airlines worldwide and identify key factors that influence passenger satisfaction.
 
 ## **Objective**
-The main objective of this project is to analyze reviews from major airlines across various regions of the world to uncover patterns and insights. By examining aspects such as overall ratings, cabin staff service, in-flight entertainment, food and beverages, seat comfort, and value for money, I aim to understand what drives customer satisfaction and distinguish the top-performing airlines in the industry.
+The main objective of this project is to analyze reviews from major airlines across various regions of the world to uncover patterns and insights that affect customer satisfaction. By examining aspects such as overall ratings, cabin staff service, in-flight entertainment, food and beverages, seat comfort, and value for money, I aim to understand what drives customer satisfaction and distinguish the top-performing airlines in the industry.
 
 ## **Tools Used**
 - Tableau
